@@ -1,4 +1,4 @@
-# Inside the Global Layoff Wave
+# In the Global Layoff Wave
 ### A Data-Driven Analysis of Global Workforce Reductions (2020–2023)
 
 ## 📌 Project Overview
